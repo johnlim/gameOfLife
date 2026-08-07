@@ -1,1 +1,2 @@
-# gameOfLife: Let it begin!
+# gameOfLife: Let it begin! Again and again.
+
